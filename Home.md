@@ -1,1 +1,2 @@
-Welcome to the Wurst7 wiki!
+# Warehouse
+[Warehouse Wiki](./Warehouse)
