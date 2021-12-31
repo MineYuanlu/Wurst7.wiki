@@ -24,10 +24,7 @@
 	> **type** - Type of container: produce**(I)**/storage**(O)**/other**(T)**  
 	> **w** - Container priority _(The higher the number, the higher the priority. def:0)_  
 	> **io**- Limit quantity type: all/itemList/countList  
-	> **a** - Limit quantity:  
-	>   - For input type, the specified number of items will be retained  
-	>   - For output type, the specified number of items will be stored at most  
-	>   - For this quantity
+	> **a** - Limit quantity
 
 	**[Use method of sign command: demonstration of input and output types](https://youtu.be/L7Gkd4oTnlY)**
 
