@@ -27,10 +27,7 @@
 	> **a** - Limit quantity:  
 	>   - For input type, the specified number of items will be retained  
 	>   - For output type, the specified number of items will be stored at most  
-	>   - For this quantity:  
-	>   - A positive number means to limit n items  
-	>   - A negative number means to limit n groups  
-	>   - And 0 means to keep the original number of items  
+	>   - For this quantity
 
 	**[Use method of sign command: demonstration of input and output types](https://youtu.be/L7Gkd4oTnlY)**
 
