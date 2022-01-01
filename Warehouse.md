@@ -60,7 +60,9 @@ So far, you have completed the basic configuration of the warehouse. You can als
 
 3. In addition to running, you can also use the where command to see which container your hand-held items are stored in  
 	`.warehouse where`  
-	> The corresponding container will be identified by a flashing frame line
+	> The corresponding container will be identified by a flashing frame line  
+	
+***
 
 
 
