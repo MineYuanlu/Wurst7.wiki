@@ -20,7 +20,8 @@
 ***
 
 2. Next, we need to mark the container, which is the most important step.  
-	`.warehouse markmode <type> [priority] [maxAmountMode] [maxAmount]`
+	`.warehouse markmode <type> [priority] [maxAmountMode] [maxAmount]` or
+	`.warehouse sign <type> [priority] [maxAmountMode] [maxAmount]`
 	> **type** - Type of container: produce**(I)**/storage**(O)**/other**(T)**  
 	> **priority** - Container priority _(The higher the number, the higher the priority. def:0)_  
 	> **maxAmountMode**- Limit quantity type: all/itemList/countList/outputList  
